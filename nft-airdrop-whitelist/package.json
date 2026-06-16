@@ -1,0 +1,28 @@
+{
+  "name": "nft-airdrop-whitelist",
+  "version": "1.0.0",
+  "description": "Stateful NFT Airdrop & Claim Engine with Merkle Whitelist and Token/NFT Eligibility Checks",
+  "main": "index.js",
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "test": "npx hardhat test"
+  },
+  "keywords": [
+    "solidity",
+    "ethereum",
+    "airdrop",
+    "merkle-tree",
+    "smart-contract"
+  ],
+  "author": "Trend Master Akademi",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.2"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.2",
+    "keccak256": "^1.0.6",
+    "merkletreejs": "^0.3.11"
+  }
+}
