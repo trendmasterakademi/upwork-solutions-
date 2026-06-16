@@ -13,4 +13,3 @@ We design and deliver:
 
 For consultations or custom builds, reach out via:
 - **Email:** info@trendmasterakademi.com
-- **Website:** www.trendmasterakademi.com
