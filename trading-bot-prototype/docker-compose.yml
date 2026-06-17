@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  trading-bot:
+    build: .
+    container_name: tradlyhub_ai_bot
+    restart: unless-stopped
+    environment:
+      - DRY_RUN=true
+      - PAPER_TRADING=true
+      - CRYPTO_SYMBOL=BTC/USDT
+      - FOREX_SYMBOL=XAUUSD
+      - LLM_API_KEY=your_openai_or_anthropic_api_key_here
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
