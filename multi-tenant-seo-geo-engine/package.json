@@ -1,0 +1,44 @@
+{
+  "name": "seo-geo-engine",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "node scripts/optimize-media.mjs && tsc -b && vite build && vite build --ssr src/engine/entry-server.tsx --outDir dist-ssr && node scripts/prerender.mjs && node scripts/generate-llms-txt.mjs && node scripts/generate-image-sitemap.mjs",
+    "lint": "oxlint",
+    "tenant:init": "node scripts/init-tenant.mjs",
+    "engine:verify-clean": "node scripts/verify-engine-clean.mjs",
+    "media:optimize": "node scripts/optimize-media.mjs",
+    "audit:ymyl": "node scripts/audit-ymyl-compliance.mjs",
+    "seo:robots-migration": "node scripts/configure-robots-mode.mjs --migration",
+    "seo:robots-lock": "node scripts/configure-robots-mode.mjs --lock",
+    "seo:indexnow:dry": "node scripts/submit-indexnow.mjs --dry-run",
+    "seo:indexnow:push": "node scripts/submit-indexnow.mjs --push",
+    "seo:indexnow:purge-legacy": "node scripts/submit-indexnow.mjs --purge-legacy",
+    "seo:cannibalization": "node scripts/audit-cannibalization.mjs",
+    "seo:cannibalization:test": "node scripts/audit-cannibalization.mjs --self-test",
+    "seo:redirect-audit": "node scripts/audit-redirects.mjs",
+    "seo:audit": "node scripts/verify-master-seo.mjs",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.52.0",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "tailwind-merge": "^3.7.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.3",
+    "@types/node": "^24.13.3",
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.7",
+    "@vitejs/plugin-react": "^6.1.1",
+    "oxlint": "^1.81.0",
+    "sharp": "^0.35.5",
+    "tailwindcss": "^4.3.3",
+    "typescript": "~6.0.2",
+    "vite": "^8.3.0"
+  }
+}

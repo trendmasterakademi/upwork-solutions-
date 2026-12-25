@@ -1,0 +1,13 @@
+{
+  "name": "adil-hizmet-local",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "engines": { "node": ">=24.0.0" },
+  "scripts": {
+    "start": "node server.ts",
+    "test": "node --test tests/*.test.ts",
+    "simulate": "node tools/simulate.ts",
+    "check": "node --check public/app.js"
+  }
+}

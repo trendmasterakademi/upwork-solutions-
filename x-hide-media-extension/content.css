@@ -1,0 +1,148 @@
+/* Daraltılmış ([data-x-media-state="collapsed"]) sarmalayıcıların içindeki eski X.com medyalarını gizle */
+html.x-hide-media-active [data-x-media-state="collapsed"] [data-testid="tweetPhoto"],
+html.x-hide-media-active [data-x-media-state="collapsed"] [data-testid="videoPlayer"],
+html.x-hide-media-active [data-x-media-state="collapsed"] [data-testid="videoComponent"],
+html.x-hide-media-active [data-x-media-state="collapsed"] [data-testid="card.layoutLarge.media"],
+html.x-hide-media-active [data-x-media-state="collapsed"] [data-testid="card.layoutSmall.media"],
+html.x-hide-media-active [data-x-media-state="collapsed"] [data-testid="card.wrapper"] {
+  display: none !important;
+}
+
+/* Henüz JS çalışmadan önceki <16ms için anti-flash koruması:
+   ASLA visibility:hidden KULLANMA (görseli gizleyip 290px yüksekliği koruduğu için boş siyah kart üretir!).
+   Yalnızca henüz işlenmemiş net medya kutularını display:none ile 0 yüksekliğe indir. */
+html.x-hide-media-active article :is(div[class*="empty:hidden"], [id$="-attachments"]) > *:not(.embedded-tweet):not([data-slot="embedded-tweet-frame"]):not(article):not([data-x-media-state]):not([data-x-media-ignore]):has(
+  video,
+  canvas,
+  picture,
+  img[src*="pbs.twimg.com/"],
+  div[aria-label="Video"][role="group"],
+  .x-image-shimmer,
+  .jetfuel-style-root,
+  a[href*="/photo/"],
+  a[href*="/video/"],
+  a[href*="/i/broadcasts/"],
+  a[href^="https://t.co/"][class*="border"],
+  a[href^="https://t.co/"][class*="overflow-hidden"],
+  [style*="aspect-ratio"],
+  [style*="padding-bottom"],
+  [class*="aspect-video"],
+  [class*="aspect-square"],
+  [class*="aspect-["]
+) {
+  display: none !important;
+}
+
+/* Tekli, çoklu, video, kart ve alıntı medya sarmalayıcılarının boş yükseklik/border/aspect-ratio/grid bırakmasını sıfırla.
+   React className'i yeniden yazsa bile data-x-media-state="collapsed" özniteliği ASLA silinmez! */
+html.x-hide-media-active [data-x-media-state="collapsed"],
+html.x-hide-media-active [data-x-ancestor-reset="true"] {
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  padding: 0 !important;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+  aspect-ratio: auto !important;
+  grid-template-rows: none !important;
+  grid-template-columns: none !important;
+  border: none !important;
+  border-width: 0 !important;
+  border-color: transparent !important;
+  border-radius: 0 !important;
+  outline: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  overflow: visible !important;
+}
+
+html.x-hide-media-active [data-x-media-state="collapsed"] {
+  margin-top: 6px !important;
+  margin-bottom: 2px !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: wrap !important;
+  gap: 6px !important;
+  justify-content: flex-start !important;
+  align-items: center !important;
+  align-self: stretch !important;
+}
+
+/* Yeni X.com çerçevelerindeki after:border / before pseudo kenarlıklarını tamamen gizle */
+html.x-hide-media-active [data-x-media-state="collapsed"]::before,
+html.x-hide-media-active [data-x-media-state="collapsed"]::after,
+html.x-hide-media-active [data-x-ancestor-reset="true"]::before,
+html.x-hide-media-active [data-x-ancestor-reset="true"]::after {
+  display: none !important;
+  content: none !important;
+  border: none !important;
+}
+
+/* Alıntı tweet (.embedded-tweet) veya çerçeveli kart içindeki daraltılmış medya satırını hizala */
+html.x-hide-media-active .embedded-tweet [data-x-media-state="collapsed"],
+html.x-hide-media-active [data-slot="embedded-tweet-frame"] [data-x-media-state="collapsed"] {
+  width: auto !important;
+  margin: 4px 12px 10px 12px !important;
+}
+
+html.x-hide-media-active .embedded-tweet .p-3 [data-x-media-state="collapsed"],
+html.x-hide-media-active [data-slot="embedded-tweet-frame"] .p-3 [data-x-media-state="collapsed"] {
+  margin: 4px 0 2px 0 !important;
+}
+
+/* Daraltılmış dış çerçeve içindeki yer tutucu dışındaki TÜM çocukları (div, a, video, img, canvas vb.) gizle */
+html.x-hide-media-active [data-x-media-state="collapsed"] > :not(.x-media-placeholder) {
+  display: none !important;
+}
+
+/* Üst sıfırlayıcıların içindeki boş spacer kardeşlerini gizle */
+html.x-hide-media-active [data-x-ancestor-reset="true"] > :not(:has([data-x-media-state="collapsed"])):not([data-x-media-state="collapsed"]) {
+  display: none !important;
+}
+
+/* İç katmanlardaki padding-bottom boş kutu bırakmasın */
+html.x-hide-media-active [data-x-media-state="collapsed"] [style*="padding-bottom"] {
+  padding-bottom: 0 !important;
+  height: auto !important;
+}
+
+/* İnce, tek satırlık minimalist çubuk tasarımı */
+.x-media-placeholder {
+  position: relative !important;
+  z-index: 30 !important;
+  pointer-events: auto !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  padding: 3px 10px !important;
+  border: 1px solid rgba(113, 118, 123, 0.35) !important;
+  border-radius: 9999px !important;
+  background-color: rgba(113, 118, 123, 0.08) !important;
+  color: #71767b !important;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+  font-size: 12px !important;
+  line-height: 16px !important;
+  cursor: pointer !important;
+  user-select: none !important;
+  transition: all 0.15s ease !important;
+}
+
+.x-media-placeholder:hover {
+  background-color: rgba(29, 155, 240, 0.12) !important;
+  color: #1d9bf0 !important;
+  border-color: rgba(29, 155, 240, 0.5) !important;
+}
+
+/* Açılan gönderi veya alıntıda (eski X.com uyumluluğu) medyayı orijinal halinde göster */
+html.x-hide-media-active [data-x-media-state="revealed"] [data-testid="tweetPhoto"],
+html.x-hide-media-active [data-x-media-state="revealed"] [data-testid="videoPlayer"],
+html.x-hide-media-active [data-x-media-state="revealed"] [data-testid="videoComponent"],
+html.x-hide-media-active [data-x-media-state="revealed"] [data-testid="card.layoutLarge.media"],
+html.x-hide-media-active [data-x-media-state="revealed"] [data-testid="card.layoutSmall.media"],
+html.x-hide-media-active [data-x-media-state="revealed"] [data-testid="card.wrapper"] {
+  display: flex !important;
+}

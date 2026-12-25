@@ -1,0 +1,17 @@
+{
+  "name": "SEO & GEO Starter Engine",
+  "short_name": "SEO Engine",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0F172A",
+  "theme_color": "#0F172A",
+  "description": "Multi-Tenant Enterprise SSG & GEO Engine",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://ornekdomain.com/</loc>
+    <image:image>
+      <image:loc>https://ornekdomain.com/site-media/og-cover.jpg</image:loc>
+      <image:title>Örnek Teknoloji &amp; Danışmanlık A.Ş.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ornekdomain.com/hakkimizda</loc>
+    <image:image>
+      <image:loc>https://ornekdomain.com/site-media/og-cover.jpg</image:loc>
+      <image:title>Hakkımızda &amp; Kurumsal Vizyon | Örnek Teknoloji &amp; Danışmanlık A.Ş.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ornekdomain.com/ekibimiz</loc>
+    <image:image>
+      <image:loc>https://ornekdomain.com/site-media/og-cover.jpg</image:loc>
+      <image:title>Uzman Kadromuz | Örnek Teknoloji &amp; Danışmanlık A.Ş.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ornekdomain.com/ekibimiz/ornek-uzman</loc>
+    <image:image>
+      <image:loc>https://ornekdomain.com/team-media/ornek-uzman.webp</image:loc>
+      <image:title>Dr. Deniz Yılmaz — Kıdemli Yönetim Danışmanı &amp; Kurucu Ortak | Örnek Teknoloji &amp; Danışmanlık A.Ş.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ornekdomain.com/hizmetlerimiz</loc>
+    <image:image>
+      <image:loc>https://ornekdomain.com/site-media/og-cover.jpg</image:loc>
+      <image:title>Hizmetlerimiz | Örnek Teknoloji &amp; Danışmanlık A.Ş.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ornekdomain.com/hizmetlerimiz/kurumsal-danismanlik</loc>
+    <image:image>
+      <image:loc>https://ornekdomain.com/site-media/og-cover.jpg</image:loc>
+      <image:title>Kurumsal Danışmanlık ve Dijital Dönüşüm Hizmetleri</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ornekdomain.com/hizmetlerimiz/stratejik-yonetim</loc>
+    <image:image>
+      <image:loc>https://ornekdomain.com/site-media/og-cover.jpg</image:loc>
+      <image:title>Stratejik Portföy, Risk ve Uyum Yönetimi</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ornekdomain.com/hizmetlerimiz/kurumsal-danismanlik/yonetim-danismanligi</loc>
+    <image:image>
+      <image:loc>https://ornekdomain.com/site-media/og-cover.jpg</image:loc>
+      <image:title>Stratejik Yönetim ve Liderlik Danışmanlığı</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ornekdomain.com/hizmetlerimiz/kurumsal-danismanlik/surec-optimizasyonu</loc>
+    <image:image>
+      <image:loc>https://ornekdomain.com/site-media/og-cover.jpg</image:loc>
+      <image:title>Operasyonel Süreç Optimizasyonu ve Yalın Yönetim</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ornekdomain.com/hizmetlerimiz/stratejik-yonetim/risk-yonetimi</loc>
+    <image:image>
+      <image:loc>https://ornekdomain.com/site-media/og-cover.jpg</image:loc>
+      <image:title>Kurumsal Risk Yönetimi ve Kriz Dayanıklılığı</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ornekdomain.com/hizmetlerimiz/stratejik-yonetim/surdurulebilirlik-stratejisi</loc>
+    <image:image>
+      <image:loc>https://ornekdomain.com/site-media/og-cover.jpg</image:loc>
+      <image:title>Sürdürülebilirlik ve ESG Stratejisi Danışmanlığı</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ornekdomain.com/blog</loc>
+    <image:image>
+      <image:loc>https://ornekdomain.com/site-media/og-cover.jpg</image:loc>
+      <image:title>Bilgi Merkezi ve Kurumsal Araştırma Rehberleri</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ornekdomain.com/blog/dijital-donusum-stratejisi-ve-is-modelleri</loc>
+    <image:image>
+      <image:loc>https://ornekdomain.com/site-media/og-cover.jpg</image:loc>
+      <image:title>Modern İş Dünyasında Dijital Dönüşüm Stratejisi ve Yeni İş Modelleri</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ornekdomain.com/blog/surdurulebilir-kurumsal-yonetim-rehberi</loc>
+    <image:image>
+      <image:loc>https://ornekdomain.com/site-media/og-cover.jpg</image:loc>
+      <image:title>Sürdürülebilir Kurumsal Yönetim ve ESG Performansı Rehberi</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ornekdomain.com/iletisim</loc>
+    <image:image>
+      <image:loc>https://ornekdomain.com/site-media/og-cover.jpg</image:loc>
+      <image:title>İletişim | Örnek Teknoloji &amp; Danışmanlık A.Ş.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ornekdomain.com/musteri-rehberi</loc>
+    <image:image>
+      <image:loc>https://ornekdomain.com/site-media/og-cover.jpg</image:loc>
+      <image:title>Müşteri Rehberi | Örnek Teknoloji &amp; Danışmanlık A.Ş.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ornekdomain.com/editoryal-ve-etik-ilkeler</loc>
+    <image:image>
+      <image:loc>https://ornekdomain.com/site-media/og-cover.jpg</image:loc>
+      <image:title>Editoryal İlkeler | Örnek Teknoloji &amp; Danışmanlık A.Ş.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ornekdomain.com/kisisel-verilerin-korunmasi-kanunu</loc>
+    <image:image>
+      <image:loc>https://ornekdomain.com/site-media/og-cover.jpg</image:loc>
+      <image:title>Kişisel Verilerin Korunması ve Aydınlatma Metni | Örnek Teknoloji &amp; Danışmanlık A.Ş.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ornekdomain.com/gizlilik-bildirimi</loc>
+    <image:image>
+      <image:loc>https://ornekdomain.com/site-media/og-cover.jpg</image:loc>
+      <image:title>Gizlilik ve Çerez Politikası | Örnek Teknoloji &amp; Danışmanlık A.Ş.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ornekdomain.com/hizmet-ve-iptal-politikasi</loc>
+    <image:image>
+      <image:loc>https://ornekdomain.com/site-media/og-cover.jpg</image:loc>
+      <image:title>Hizmet, Randevu ve İptal Politikası | Örnek Teknoloji &amp; Danışmanlık A.Ş.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ornekdomain.com/iletisim-ve-calisma-politikasi</loc>
+    <image:image>
+      <image:loc>https://ornekdomain.com/site-media/og-cover.jpg</image:loc>
+      <image:title>İletişim ve Profesyonel Sınırlar Politikası | Örnek Teknoloji &amp; Danışmanlık A.Ş.</image:title>
+    </image:image>
+  </url>
+</urlset>

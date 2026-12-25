@@ -1,0 +1,12 @@
+# ROBOTS.TXT - PRODUCTION LOCK MODE (Sıkı Güvenlik ve Temiz İndeks)
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /private/
+Disallow: /api/
+Disallow: /wp-admin
+Disallow: /wp-includes
+
+# Canonical Sitemaps
+Sitemap: https://ornekdomain.com/sitemap.xml
+Sitemap: https://ornekdomain.com/sitemap-images.xml

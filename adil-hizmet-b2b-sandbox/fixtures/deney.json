@@ -1,0 +1,13 @@
+{
+  "version":"D1",
+  "label":"Adil Hizmet",
+  "market":"TR", "locale":"tr-TR", "currency":"TRY", "timezone":"Europe/Istanbul",
+  "categories":["Web sitesi","E-ticaret","Özel yazılım","Mobil uygulama","UI/UX tasarımı"],
+  "profile":"TR-B2B-uzaktan", "fees":[600,800,1000],
+  "policy":{
+    "slots":3, "maxInvites":5, "capacity":2, "inviteHours":12, "window":72, "silent":24, "selectHours":48, "reviewDays":14,
+    "history":28, "minM":70, "gap":10, "newLimit":3, "discovery":true,
+    "weights":[55,20,15,10], "scoreWeights":[0.75,0.15,0.10], "prior":3.75, "count":5,
+    "commission":800,"vat":2000,"feeVat":2000,"withholding":100
+  }
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      width: 240px;
+      padding: 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: #15202b;
+      color: #ffffff;
+      margin: 0;
+    }
+    .header {
+      font-size: 15px;
+      font-weight: 700;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 14px;
+    }
+    input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+      accent-color: #1d9bf0;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">Media Hider for X</div>
+  <div class="row">
+    <label for="toggleMedia">Medyaları Gizle</label>
+    <input type="checkbox" id="toggleMedia" checked>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

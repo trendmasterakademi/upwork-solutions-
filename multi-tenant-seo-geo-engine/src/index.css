@@ -1,0 +1,81 @@
+@import "tailwindcss";
+@import "./fonts.css";
+
+:root {
+  --brand-surface: #0F172A;
+  --brand-surface-card: #1E293B;
+  --brand-surface-dark: #0B0F19;
+  --brand-surface-dark-card: #161F30;
+
+  --brand-primary: #0284C7;
+  --brand-primary-hover: #0369A1;
+  --brand-primary-wash: #0C4A6E;
+  --brand-primary-border: #38BDF8;
+
+  --brand-accent: #38BDF8;
+  --brand-accent-hover: #7DD3FC;
+  --brand-accent-wash: #0369A1;
+  --brand-accent-light: #BAE6FD;
+
+  --brand-ink: #F8FAFC;
+  --brand-ink-secondary: #CBD5E1;
+  --brand-ink-muted: #94A3B8;
+
+  --brand-rule: #334155;
+  --brand-rule-strong: #475569;
+  --brand-rule-subtle: #1E293B;
+
+  --font-serif: 'Source Serif 4', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+}
+
+::selection {
+  background-color: var(--brand-primary);
+  color: #FFFFFF;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 4.5rem;
+  overflow-x: clip;
+}
+
+@media (min-width: 768px) {
+  html {
+    scroll-padding-top: 6.5rem;
+  }
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--brand-surface);
+  color: var(--brand-ink);
+  overflow-x: clip;
+  margin: 0;
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+.font-sans {
+  font-family: var(--font-sans);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.25s ease-out forwards;
+}

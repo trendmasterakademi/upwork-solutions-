@@ -1,0 +1,62 @@
+{
+  "mcpServers": {
+    "proj-context7": {
+      "serverUrl": "https://mcp.context7.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${CONTEXT7_API_KEY}"
+      },
+      "tools": {
+        "resolve-library-id": { "eager": true },
+        "query-docs": { "eager": true }
+      },
+      "timeoutSeconds": 60
+    },
+    "proj-next-devtools": {
+      "command": "npx",
+      "args": ["-y", "next-devtools-mcp@latest"],
+      "timeoutSeconds": 60
+    },
+    "proj-serena": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/oraios/serena",
+        "serena",
+        "start-mcp-server",
+        "--context",
+        "ide-assistant"
+      ],
+      "env": {
+        "PYTHONIOENCODING": "utf-8",
+        "FORCE_COLOR": "0"
+      },
+      "timeoutSeconds": 180
+    },
+    "proj-supabase-ro": {
+      "serverUrl": "https://mcp.supabase.com/mcp?project_ref=${SUPABASE_PROJECT_REF}&read_only=true",
+      "timeoutSeconds": 120
+    },
+    "proj-postgres-ro": {
+      "command": "uvx",
+      "args": ["postgres-mcp", "--access-mode=restricted"],
+      "env": {
+        "DATABASE_URI": "${READONLY_DATABASE_URI}"
+      },
+      "timeoutSeconds": 120
+    },
+    "proj-playwright": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp@latest",
+        "--isolated",
+        "--caps=testing,network"
+      ],
+      "timeoutSeconds": 180
+    },
+    "proj-motion": {
+      "serverUrl": "https://mcp.motion.dev",
+      "timeoutSeconds": 60
+    }
+  }
+}
